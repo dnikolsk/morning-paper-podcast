@@ -7,7 +7,7 @@
     <description>Morning Paper: a private daily audio briefing.</description>
     <language>en-us</language>
     <copyright>Morning Paper</copyright>
-    <lastBuildDate>Sat, 28 Nov 2026 10:54:18 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 10:47:40 +0000</lastBuildDate>
     <itunes:author>Morning Paper</itunes:author>
     <image>
       <url>https://dnikolsk.github.io/morning-paper-podcast/cover.jpg</url>
@@ -24,6 +24,19 @@
       <itunes:email>dnikolsk@gmail.com</itunes:email>
     </itunes:owner>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morning Paper 2026-11-29: OpenAI counter-sues Apple over trade secrets; Netanyahu offers rival Eisenkot the first turn as prime minister; Sunny today, soaking rain tonight</title>
+      <link>https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-11-29.mp3</link>
+      <guid isPermaLink="false">morning-paper-2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 06:00:00 +0000</pubDate>
+      <description>OpenAI has counter-sued Apple, accusing it of obtaining confidential information through a rehired former employee and of discouraging suppliers from working on OpenAI devices. In Israel, Netanyahu offers opposition leader Gadi Eisenkot the first turn as prime minister in a rotating unity government. Locally, a mostly sunny Sunday gives way to soaking rain after 10 tonight, on one of the year's busiest travel days.</description>
+      <enclosure url="https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-11-29.mp3" length="12501932" type="audio/mpeg" />
+      <itunes:title>Morning Paper 2026-11-29: OpenAI counter-sues Apple over trade secrets; Netanyahu offers rival Eisenkot the first turn as prime minister; Sunny today, soaking rain tonight</itunes:title>
+      <itunes:summary>OpenAI has counter-sued Apple, accusing it of obtaining confidential information through a rehired former employee and of discouraging suppliers from working on OpenAI devices. In Israel, Netanyahu offers opposition leader Gadi Eisenkot the first turn as prime minister in a rotating unity government. Locally, a mostly sunny Sunday gives way to soaking rain after 10 tonight, on one of the year's busiest travel days.</itunes:summary>
+      <itunes:duration>781</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Paper 2026-11-28: A physicist says GPT-6 Astra helped him tackle quantum gravity; Blast near an Afghan school kills seven students; Parade day: dry and breezy, with closures on the West Side</title>
       <link>https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-11-28.mp3</link>
