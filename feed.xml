@@ -7,7 +7,7 @@
     <description>Morning Paper: a private daily audio briefing.</description>
     <language>en-us</language>
     <copyright>Morning Paper</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 10:55:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 10:45:04 +0000</lastBuildDate>
     <itunes:author>Morning Paper</itunes:author>
     <image>
       <url>https://dnikolsk.github.io/morning-paper-podcast/cover.jpg</url>
@@ -24,6 +24,19 @@
       <itunes:email>dnikolsk@gmail.com</itunes:email>
     </itunes:owner>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morning Paper 2026-12-02: Huang tells Congress some Nvidia chips did reach China, lawmakers say; Warren Buffett dies at 96; Landmarks panel clears a path to demolish West Park Presbyterian</title>
+      <link>https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-02.mp3</link>
+      <guid isPermaLink="false">morning-paper-2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
+      <description>Nvidia chief Jensen Huang spent nearly twelve hours answering lawmakers' questions behind closed doors; afterward, Democrats said he admitted some Nvidia chips had been diverted to China. Warren Buffett has died at 96. In New York, the Landmarks Preservation Commission cleared a path that could lead to demolishing West Park Presbyterian Church.</description>
+      <enclosure url="https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-02.mp3" length="11682476" type="audio/mpeg" />
+      <itunes:title>Morning Paper 2026-12-02: Huang tells Congress some Nvidia chips did reach China, lawmakers say; Warren Buffett dies at 96; Landmarks panel clears a path to demolish West Park Presbyterian</itunes:title>
+      <itunes:summary>Nvidia chief Jensen Huang spent nearly twelve hours answering lawmakers' questions behind closed doors; afterward, Democrats said he admitted some Nvidia chips had been diverted to China. Warren Buffett has died at 96. In New York, the Landmarks Preservation Commission cleared a path that could lead to demolishing West Park Presbyterian Church.</itunes:summary>
+      <itunes:duration>730</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Paper 2026-12-01: Claude found a theoretical crack in post-quantum encryption, but no real-world threat; UK says AI tools likely used in benefits cyberattack; Fair Fares half-price transit opens to 340,000 more New Yorkers</title>
       <link>https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-01.mp3</link>
