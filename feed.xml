@@ -7,7 +7,7 @@
     <description>Morning Paper: a private daily audio briefing.</description>
     <language>en-us</language>
     <copyright>Morning Paper</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 10:52:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 10:47:10 +0000</lastBuildDate>
     <itunes:author>Morning Paper</itunes:author>
     <image>
       <url>https://dnikolsk.github.io/morning-paper-podcast/cover.jpg</url>
@@ -24,6 +24,19 @@
       <itunes:email>dnikolsk@gmail.com</itunes:email>
     </itunes:owner>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morning Paper 2026-12-04: OpenAI's revenue reportedly stalls, and AI stocks slide; Five killed in an accident at Russia's Sarov nuclear centre; NYC passes a ban on the fastest e-bikes</title>
+      <link>https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-04.mp3</link>
+      <guid isPermaLink="false">morning-paper-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>The Wall Street Journal reported OpenAI ended November with about $50 billion in annualized revenue, roughly flat with September and almost 20 percent below its quarterly target, and AI stocks slid. Five people were killed in an accident at Russia's Sarov nuclear centre. New York City passed a ban on the fastest e-bikes.</description>
+      <enclosure url="https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-04.mp3" length="10376108" type="audio/mpeg" />
+      <itunes:title>Morning Paper 2026-12-04: OpenAI's revenue reportedly stalls, and AI stocks slide; Five killed in an accident at Russia's Sarov nuclear centre; NYC passes a ban on the fastest e-bikes</itunes:title>
+      <itunes:summary>The Wall Street Journal reported OpenAI ended November with about $50 billion in annualized revenue, roughly flat with September and almost 20 percent below its quarterly target, and AI stocks slid. Five people were killed in an accident at Russia's Sarov nuclear centre. New York City passed a ban on the fastest e-bikes.</itunes:summary>
+      <itunes:duration>648</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Paper 2026-12-03: Big Tech and U.S. security agencies sound a post-quantum alarm, and bitcoin tumbles; Russian strikes hit Kyiv's opera house, the German embassy and a mall; Supreme Court weighs AR-15 bans, and the NYPD warns of fallout</title>
       <link>https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-03.mp3</link>
