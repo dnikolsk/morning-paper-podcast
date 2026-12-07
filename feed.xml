@@ -7,7 +7,7 @@
     <description>Morning Paper: a private daily audio briefing.</description>
     <language>en-us</language>
     <copyright>Morning Paper</copyright>
-    <lastBuildDate>Sun, 06 Dec 2026 10:46:52 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 10:46:22 +0000</lastBuildDate>
     <itunes:author>Morning Paper</itunes:author>
     <image>
       <url>https://dnikolsk.github.io/morning-paper-podcast/cover.jpg</url>
@@ -24,6 +24,19 @@
       <itunes:email>dnikolsk@gmail.com</itunes:email>
     </itunes:owner>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morning Paper 2026-12-07: OpenAI says its AI disproved the smooth 4D Poincaré conjecture; Eisenkot says he has formed a government to replace Netanyahu; Rain early, then a windy afternoon</title>
+      <link>https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-07.mp3</link>
+      <guid isPermaLink="false">morning-paper-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+      <description>OpenAI says its AI disproved a famous conjecture in four-dimensional geometry, posting six manuscripts that have not yet been independently verified. In Israel, Benny Eisenkot says he has formed a government to replace Netanyahu. In New York, rain early, then a windy afternoon.</description>
+      <enclosure url="https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-07.mp3" length="11496236" type="audio/mpeg" />
+      <itunes:title>Morning Paper 2026-12-07: OpenAI says its AI disproved the smooth 4D Poincaré conjecture; Eisenkot says he has formed a government to replace Netanyahu; Rain early, then a windy afternoon</itunes:title>
+      <itunes:summary>OpenAI says its AI disproved a famous conjecture in four-dimensional geometry, posting six manuscripts that have not yet been independently verified. In Israel, Benny Eisenkot says he has formed a government to replace Netanyahu. In New York, rain early, then a windy afternoon.</itunes:summary>
+      <itunes:duration>718</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Paper 2026-12-06: OpenAI and Anthropic say they're the labs behind the NSA's encryption warning; Israel says it killed Hamas's military chief in Gaza City; Dry and cool today, heavy rain tonight</title>
       <link>https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-06.mp3</link>
