@@ -7,7 +7,7 @@
     <description>Morning Paper: a private daily audio briefing.</description>
     <language>en-us</language>
     <copyright>Morning Paper</copyright>
-    <lastBuildDate>Mon, 07 Dec 2026 10:46:22 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 10:46:50 +0000</lastBuildDate>
     <itunes:author>Morning Paper</itunes:author>
     <image>
       <url>https://dnikolsk.github.io/morning-paper-podcast/cover.jpg</url>
@@ -24,6 +24,19 @@
       <itunes:email>dnikolsk@gmail.com</itunes:email>
     </itunes:owner>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morning Paper 2026-12-08: The New York Times sues Grok's maker over its articles; Germany's far-right AfD falls one vote short in its bid to run a state; Sunny, chilly and breezy</title>
+      <link>https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-08.mp3</link>
+      <guid isPermaLink="false">morning-paper-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+      <description>The New York Times is suing SpaceX Super Intelligence, the SpaceX unit that makes Grok, saying the chatbot was trained on millions of its articles without permission and recites Times content. In Germany, the far-right AfD fell one vote short of running a state government. In New York, it's sunny, chilly and breezy.</description>
+      <enclosure url="https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-08.mp3" length="11247788" type="audio/mpeg" />
+      <itunes:title>Morning Paper 2026-12-08: The New York Times sues Grok's maker over its articles; Germany's far-right AfD falls one vote short in its bid to run a state; Sunny, chilly and breezy</itunes:title>
+      <itunes:summary>The New York Times is suing SpaceX Super Intelligence, the SpaceX unit that makes Grok, saying the chatbot was trained on millions of its articles without permission and recites Times content. In Germany, the far-right AfD fell one vote short of running a state government. In New York, it's sunny, chilly and breezy.</itunes:summary>
+      <itunes:duration>703</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Paper 2026-12-07: OpenAI says its AI disproved the smooth 4D Poincaré conjecture; Eisenkot says he has formed a government to replace Netanyahu; Rain early, then a windy afternoon</title>
       <link>https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-07.mp3</link>
