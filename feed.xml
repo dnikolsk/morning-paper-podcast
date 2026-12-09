@@ -7,7 +7,7 @@
     <description>Morning Paper: a private daily audio briefing.</description>
     <language>en-us</language>
     <copyright>Morning Paper</copyright>
-    <lastBuildDate>Tue, 08 Dec 2026 10:46:50 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 10:54:20 +0000</lastBuildDate>
     <itunes:author>Morning Paper</itunes:author>
     <image>
       <url>https://dnikolsk.github.io/morning-paper-podcast/cover.jpg</url>
@@ -24,6 +24,19 @@
       <itunes:email>dnikolsk@gmail.com</itunes:email>
     </itunes:owner>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morning Paper 2026-12-09: Microsoft says AI is "slipping beyond our control" and asks Congress for a safety law; Houthi strike damages Riyadh's Kingdom Tower, injuring 13; AOC will run for Senate in 2028, not president</title>
+      <link>https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-09.mp3</link>
+      <guid isPermaLink="false">morning-paper-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>Microsoft president Brad Smith asked Congress to pass an AI safety law, saying AI is slipping beyond our control. A Houthi strike damaged Riyadh's Kingdom Tower and injured 13. AOC said she will run for Senate in 2028, not president.</description>
+      <enclosure url="https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-09.mp3" length="11270060" type="audio/mpeg" />
+      <itunes:title>Morning Paper 2026-12-09: Microsoft says AI is "slipping beyond our control" and asks Congress for a safety law; Houthi strike damages Riyadh's Kingdom Tower, injuring 13; AOC will run for Senate in 2028, not president</itunes:title>
+      <itunes:summary>Microsoft president Brad Smith asked Congress to pass an AI safety law, saying AI is slipping beyond our control. A Houthi strike damaged Riyadh's Kingdom Tower and injured 13. AOC said she will run for Senate in 2028, not president.</itunes:summary>
+      <itunes:duration>704</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Paper 2026-12-08: The New York Times sues Grok's maker over its articles; Germany's far-right AfD falls one vote short in its bid to run a state; Sunny, chilly and breezy</title>
       <link>https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-08.mp3</link>
