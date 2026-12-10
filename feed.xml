@@ -7,7 +7,7 @@
     <description>Morning Paper: a private daily audio briefing.</description>
     <language>en-us</language>
     <copyright>Morning Paper</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 10:54:20 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 10:55:07 +0000</lastBuildDate>
     <itunes:author>Morning Paper</itunes:author>
     <image>
       <url>https://dnikolsk.github.io/morning-paper-podcast/cover.jpg</url>
@@ -24,6 +24,19 @@
       <itunes:email>dnikolsk@gmail.com</itunes:email>
     </itunes:owner>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morning Paper 2026-12-10: ChatGPT will now warn, cut off and pause users fixated on violence; Israel votes today on a government without Netanyahu; Shutdown clock: the House passes a stopgap, and the Senate is next</title>
+      <link>https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-10.mp3</link>
+      <guid isPermaLink="false">morning-paper-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+      <description>OpenAI said ChatGPT will now warn users, end conversations and pause accounts for 24 hours when a user appears fixated on violence against others. In Israel, parliament votes today on Gadi Eisenkot's coalition to replace Netanyahu. The House passed a stopgap to fund the government through March 19, and the Senate is next ahead of Friday's midnight deadline.</description>
+      <enclosure url="https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-10.mp3" length="11791916" type="audio/mpeg" />
+      <itunes:title>Morning Paper 2026-12-10: ChatGPT will now warn, cut off and pause users fixated on violence; Israel votes today on a government without Netanyahu; Shutdown clock: the House passes a stopgap, and the Senate is next</itunes:title>
+      <itunes:summary>OpenAI said ChatGPT will now warn users, end conversations and pause accounts for 24 hours when a user appears fixated on violence against others. In Israel, parliament votes today on Gadi Eisenkot's coalition to replace Netanyahu. The House passed a stopgap to fund the government through March 19, and the Senate is next ahead of Friday's midnight deadline.</itunes:summary>
+      <itunes:duration>737</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Paper 2026-12-09: Microsoft says AI is "slipping beyond our control" and asks Congress for a safety law; Houthi strike damages Riyadh's Kingdom Tower, injuring 13; AOC will run for Senate in 2028, not president</title>
       <link>https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-09.mp3</link>
