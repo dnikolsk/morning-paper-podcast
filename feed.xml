@@ -7,7 +7,7 @@
     <description>Morning Paper: a private daily audio briefing.</description>
     <language>en-us</language>
     <copyright>Morning Paper</copyright>
-    <lastBuildDate>Fri, 11 Dec 2026 11:18:03 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 10:47:59 +0000</lastBuildDate>
     <itunes:author>Morning Paper</itunes:author>
     <image>
       <url>https://dnikolsk.github.io/morning-paper-podcast/cover.jpg</url>
@@ -24,6 +24,19 @@
       <itunes:email>dnikolsk@gmail.com</itunes:email>
     </itunes:owner>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morning Paper 2026-12-12: OpenAI ships GPT-6.3 Astra, a model that can watch and listen; Russia and Ukraine back Trump's holiday ceasefire plan; Shutdown averted</title>
+      <link>https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-12.mp3</link>
+      <guid isPermaLink="false">morning-paper-2026-12-12</guid>
+      <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+      <description>OpenAI released GPT-6.3 Astra, which for the first time takes in audio and video directly and can keep working on one task for hours in a new persistent mode. Russia and Ukraine are both signaling support for holiday ceasefires backed by President Trump. The Senate voted 82 to 14 late Friday to pass the funding bill, averting a shutdown.</description>
+      <enclosure url="https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-12.mp3" length="10936364" type="audio/mpeg" />
+      <itunes:title>Morning Paper 2026-12-12: OpenAI ships GPT-6.3 Astra, a model that can watch and listen; Russia and Ukraine back Trump's holiday ceasefire plan; Shutdown averted</itunes:title>
+      <itunes:summary>OpenAI released GPT-6.3 Astra, which for the first time takes in audio and video directly and can keep working on one task for hours in a new persistent mode. Russia and Ukraine are both signaling support for holiday ceasefires backed by President Trump. The Senate voted 82 to 14 late Friday to pass the funding bill, averting a shutdown.</itunes:summary>
+      <itunes:duration>683</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Paper 2026-12-11: Time names Anthropic's Dario Amodei Person of the Year; Eisenkot takes over as Israel's prime minister; Shutdown deadline is midnight tonight, and the Senate votes today</title>
       <link>https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-11.mp3</link>
