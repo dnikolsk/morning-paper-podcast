@@ -7,7 +7,7 @@
     <description>Morning Paper: a private daily audio briefing.</description>
     <language>en-us</language>
     <copyright>Morning Paper</copyright>
-    <lastBuildDate>Mon, 14 Dec 2026 10:51:50 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 10:55:36 +0000</lastBuildDate>
     <itunes:author>Morning Paper</itunes:author>
     <image>
       <url>https://dnikolsk.github.io/morning-paper-podcast/cover.jpg</url>
@@ -24,6 +24,19 @@
       <itunes:email>dnikolsk@gmail.com</itunes:email>
     </itunes:owner>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morning Paper 2026-12-15: UK prime minister: a "dangerous" AI incident may be weeks away; Putin tells the G20 it's "not an invasion"; Trump says "it takes two to tango"; Two planes clip tails at JFK; three minor injuries</title>
+      <link>https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-15.mp3</link>
+      <guid isPermaLink="false">morning-paper-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
+      <description>After meeting AI executives on the sidelines of the G20 in Miami, Prime Minister Andy Burnham said "we are potentially months, possibly weeks away from quite a dangerous incident" and "we do need to act." Addressing the Miami summit by video at Trump's invitation, Putin called his war in Ukraine an operation to protect self-determination, not an invasion. An El Al 787 being towed for its Tel Aviv departure and a Delta Connection jet run by Endeavor Air touched tails on a terminal ramp around 12:11am.</description>
+      <enclosure url="https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-15.mp3" length="11588396" type="audio/mpeg" />
+      <itunes:title>Morning Paper 2026-12-15: UK prime minister: a "dangerous" AI incident may be weeks away; Putin tells the G20 it's "not an invasion"; Trump says "it takes two to tango"; Two planes clip tails at JFK; three minor injuries</itunes:title>
+      <itunes:summary>After meeting AI executives on the sidelines of the G20 in Miami, Prime Minister Andy Burnham said "we are potentially months, possibly weeks away from quite a dangerous incident" and "we do need to act." Addressing the Miami summit by video at Trump's invitation, Putin called his war in Ukraine an operation to protect self-determination, not an invasion. An El Al 787 being towed for its Tel Aviv departure and a Delta Connection jet run by Endeavor Air touched tails on a terminal ramp around 12:11am.</itunes:summary>
+      <itunes:duration>724</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Paper 2026-12-14: Microsoft cloud outage grounds hundreds of IndiGo flights; Earthquake in northwest China kills at least 61; PATH riders: expect possible delays this morning</title>
       <link>https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-14.mp3</link>
