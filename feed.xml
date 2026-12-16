@@ -7,7 +7,7 @@
     <description>Morning Paper: a private daily audio briefing.</description>
     <language>en-us</language>
     <copyright>Morning Paper</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 10:55:36 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 10:51:46 +0000</lastBuildDate>
     <itunes:author>Morning Paper</itunes:author>
     <image>
       <url>https://dnikolsk.github.io/morning-paper-podcast/cover.jpg</url>
@@ -24,6 +24,19 @@
       <itunes:email>dnikolsk@gmail.com</itunes:email>
     </itunes:owner>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morning Paper 2026-12-16: The New York Times signs an AI licensing deal with Google; Trump closes the G20: "I believe that Putin wants to make a deal"; Hochul adds $350 million to bring new fare gates to 200 subway stations; Federal agent charged with murder in Alex Pretti's death</title>
+      <link>https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-16.mp3</link>
+      <guid isPermaLink="false">morning-paper-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+      <description>The Times announced a multiyear agreement Tuesday that lets Google train its AI models on Times articles and use summaries and excerpts across its AI products, according to TheWrap. Wrapping up the G20 summit at his Miami golf resort, Trump said "I believe that Putin wants to make a deal," adding, "I don't believe that Zelensky wants to make a deal." Minnesota prosecutors charged Jesus Ochoa, 44, with two counts of second-degree murder in the Jan. 24 shooting of Pretti, an intensive care nurse and US citizen, in Minneapolis.</description>
+      <enclosure url="https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-16.mp3" length="12506540" type="audio/mpeg" />
+      <itunes:title>Morning Paper 2026-12-16: The New York Times signs an AI licensing deal with Google; Trump closes the G20: "I believe that Putin wants to make a deal"; Hochul adds $350 million to bring new fare gates to 200 subway stations; Federal agent charged with murder in Alex Pretti's death</itunes:title>
+      <itunes:summary>The Times announced a multiyear agreement Tuesday that lets Google train its AI models on Times articles and use summaries and excerpts across its AI products, according to TheWrap. Wrapping up the G20 summit at his Miami golf resort, Trump said "I believe that Putin wants to make a deal," adding, "I don't believe that Zelensky wants to make a deal." Minnesota prosecutors charged Jesus Ochoa, 44, with two counts of second-degree murder in the Jan. 24 shooting of Pretti, an intensive care nurse and US citizen, in Minneapolis.</itunes:summary>
+      <itunes:duration>782</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Paper 2026-12-15: UK prime minister: a "dangerous" AI incident may be weeks away; Putin tells the G20 it's "not an invasion"; Trump says "it takes two to tango"; Two planes clip tails at JFK; three minor injuries</title>
       <link>https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-15.mp3</link>
