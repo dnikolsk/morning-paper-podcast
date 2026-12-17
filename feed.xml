@@ -7,7 +7,7 @@
     <description>Morning Paper: a private daily audio briefing.</description>
     <language>en-us</language>
     <copyright>Morning Paper</copyright>
-    <lastBuildDate>Wed, 16 Dec 2026 10:51:46 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 10:49:44 +0000</lastBuildDate>
     <itunes:author>Morning Paper</itunes:author>
     <image>
       <url>https://dnikolsk.github.io/morning-paper-podcast/cover.jpg</url>
@@ -24,6 +24,19 @@
       <itunes:email>dnikolsk@gmail.com</itunes:email>
     </itunes:owner>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morning Paper 2026-12-17: Four states sue the top AI labs to halt "ultrahazardous" AI; India and the EU sign the "mother of all deals"; Trump vetoes the Epstein files bill 20 minutes before it would have become law; NYPD rushes 200 more officers into the subway starting next week</title>
+      <link>https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-17.mp3</link>
+      <guid isPermaLink="false">morning-paper-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+      <description>Attorneys general from Kentucky, New Hampshire, New Mexico and Rhode Island filed a joint federal complaint in Rhode Island against Anthropic, Alphabet/Google, Meta, OpenAI and SpaceX, plus China's Alibaba, DeepSeek, Moonshot AI and Z.ai. Signed in Brussels on Wednesday after nearly two decades of talks, the agreement covers a market of nearly two billion people and liberalizes trade covering over 96% of EU exports to India and 99% of Indian exports to the EU. Trump called the Epstein Files Transparency Act II "patently unconstitutional" and said it punished witnesses who helped law enforcement.</description>
+      <enclosure url="https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-17.mp3" length="11415212" type="audio/mpeg" />
+      <itunes:title>Morning Paper 2026-12-17: Four states sue the top AI labs to halt "ultrahazardous" AI; India and the EU sign the "mother of all deals"; Trump vetoes the Epstein files bill 20 minutes before it would have become law; NYPD rushes 200 more officers into the subway starting next week</itunes:title>
+      <itunes:summary>Attorneys general from Kentucky, New Hampshire, New Mexico and Rhode Island filed a joint federal complaint in Rhode Island against Anthropic, Alphabet/Google, Meta, OpenAI and SpaceX, plus China's Alibaba, DeepSeek, Moonshot AI and Z.ai. Signed in Brussels on Wednesday after nearly two decades of talks, the agreement covers a market of nearly two billion people and liberalizes trade covering over 96% of EU exports to India and 99% of Indian exports to the EU. Trump called the Epstein Files Transparency Act II "patently unconstitutional" and said it punished witnesses who helped law enforcement.</itunes:summary>
+      <itunes:duration>713</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Paper 2026-12-16: The New York Times signs an AI licensing deal with Google; Trump closes the G20: "I believe that Putin wants to make a deal"; Hochul adds $350 million to bring new fare gates to 200 subway stations; Federal agent charged with murder in Alex Pretti's death</title>
       <link>https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-16.mp3</link>
