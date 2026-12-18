@@ -7,7 +7,7 @@
     <description>Morning Paper: a private daily audio briefing.</description>
     <language>en-us</language>
     <copyright>Morning Paper</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 10:49:44 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 10:51:21 +0000</lastBuildDate>
     <itunes:author>Morning Paper</itunes:author>
     <image>
       <url>https://dnikolsk.github.io/morning-paper-podcast/cover.jpg</url>
@@ -24,6 +24,19 @@
       <itunes:email>dnikolsk@gmail.com</itunes:email>
     </itunes:owner>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morning Paper 2026-12-18: Anthropic opens 270 Claude-discovered biology leads with $100M in grants; Ukraine strikes the Russian bridge to Crimea again, halting traffic; Congress overrides Trump's Epstein files veto hours after he blocked the bill; NYC Council passes Mamdani-backed Amazon delivery rules 41–8</title>
+      <link>https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-18.mp3</link>
+      <guid isPermaLink="false">morning-paper-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 06:00:00 +0000</pubDate>
+      <description>Over two months, thousands of Claude agents combed public genomics and protein databases, generating roughly 2.3 million raw leads that narrowed through multi-agent critique and human review to 270 published "Claude Conjectures." Ukraine attacked the landmark 12-mile Crimean Bridge linking Russia to occupied Crimea, prompting Russian authorities to temporarily suspend traffic while emergency crews responded. In a rare, overwhelming bipartisan rebuke, Congress overrode President Trump's veto of legislation mandating the release of additional Jeffrey Epstein files, immediately enacting it into law.</description>
+      <enclosure url="https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-18.mp3" length="12288428" type="audio/mpeg" />
+      <itunes:title>Morning Paper 2026-12-18: Anthropic opens 270 Claude-discovered biology leads with $100M in grants; Ukraine strikes the Russian bridge to Crimea again, halting traffic; Congress overrides Trump's Epstein files veto hours after he blocked the bill; NYC Council passes Mamdani-backed Amazon delivery rules 41–8</itunes:title>
+      <itunes:summary>Over two months, thousands of Claude agents combed public genomics and protein databases, generating roughly 2.3 million raw leads that narrowed through multi-agent critique and human review to 270 published "Claude Conjectures." Ukraine attacked the landmark 12-mile Crimean Bridge linking Russia to occupied Crimea, prompting Russian authorities to temporarily suspend traffic while emergency crews responded. In a rare, overwhelming bipartisan rebuke, Congress overrode President Trump's veto of legislation mandating the release of additional Jeffrey Epstein files, immediately enacting it into law.</itunes:summary>
+      <itunes:duration>768</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Paper 2026-12-17: Four states sue the top AI labs to halt "ultrahazardous" AI; India and the EU sign the "mother of all deals"; Trump vetoes the Epstein files bill 20 minutes before it would have become law; NYPD rushes 200 more officers into the subway starting next week</title>
       <link>https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-17.mp3</link>
