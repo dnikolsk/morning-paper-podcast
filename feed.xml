@@ -7,7 +7,7 @@
     <description>Morning Paper: a private daily audio briefing.</description>
     <language>en-us</language>
     <copyright>Morning Paper</copyright>
-    <lastBuildDate>Sat, 19 Dec 2026 10:54:39 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:47:50 +0000</lastBuildDate>
     <itunes:author>Morning Paper</itunes:author>
     <image>
       <url>https://dnikolsk.github.io/morning-paper-podcast/cover.jpg</url>
@@ -24,6 +24,19 @@
       <itunes:email>dnikolsk@gmail.com</itunes:email>
     </itunes:owner>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morning Paper 2026-12-20: Anthropic to block Claude from LLM pretraining research; Violent Tel Aviv protests injure 43 police; US Senate blocks $1.15T defense bill; Penn Station overhaul could snarl NYC trains for seven years</title>
+      <link>https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-20.mp3</link>
+      <guid isPermaLink="false">morning-paper-2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+      <description>Anthropic blocks Claude from LLM pretraining research, plus OpenAI's Codex oversight audit, Neel Nanda's DeepMind exit and the FAA's AI air-traffic push. World: Tel Aviv protests, GRU linked to Serbian blasts, Senate stalls defense bill, French cost-of-living protests. US/NYC: Penn Station overhaul warning, Hochul vetoes, coast-to-coast winter storm. Deep Dive: Why can't AI researchers tell what their own agents changed? (OpenAI's Codex oversight study). Markets.</description>
+      <enclosure url="https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-20.mp3" length="13072940" type="audio/mpeg" />
+      <itunes:title>Morning Paper 2026-12-20: Anthropic to block Claude from LLM pretraining research; Violent Tel Aviv protests injure 43 police; US Senate blocks $1.15T defense bill; Penn Station overhaul could snarl NYC trains for seven years</itunes:title>
+      <itunes:summary>Anthropic blocks Claude from LLM pretraining research, plus OpenAI's Codex oversight audit, Neel Nanda's DeepMind exit and the FAA's AI air-traffic push. World: Tel Aviv protests, GRU linked to Serbian blasts, Senate stalls defense bill, French cost-of-living protests. US/NYC: Penn Station overhaul warning, Hochul vetoes, coast-to-coast winter storm. Deep Dive: Why can't AI researchers tell what their own agents changed? (OpenAI's Codex oversight study). Markets.</itunes:summary>
+      <itunes:duration>817</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Paper 2026-12-19: Google launches Gemini Helium, cutting output tokens by 40%+; Trump warns South Korea he will pull U.S. troops unless trade deficit shrinks; Luigi Mangione sentenced to 35+ years in federal prison; Brooklyn sinkhole from 1890 water main slows subways</title>
       <link>https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-19.mp3</link>
