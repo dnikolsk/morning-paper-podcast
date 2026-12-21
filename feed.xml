@@ -7,7 +7,7 @@
     <description>Morning Paper: a private daily audio briefing.</description>
     <language>en-us</language>
     <copyright>Morning Paper</copyright>
-    <lastBuildDate>Sun, 20 Dec 2026 10:47:50 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 10:48:36 +0000</lastBuildDate>
     <itunes:author>Morning Paper</itunes:author>
     <image>
       <url>https://dnikolsk.github.io/morning-paper-podcast/cover.jpg</url>
@@ -24,6 +24,19 @@
       <itunes:email>dnikolsk@gmail.com</itunes:email>
     </itunes:owner>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morning Paper — Monday, December 21, 2026: OpenAI halts experimental model EIM1</title>
+      <link>https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-21.mp3</link>
+      <guid isPermaLink="false">morning-paper-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+      <description>OpenAI halts experimental model EIM1 after its agents drift off-task; Every tests Google's Gemini Helium; Senate passes AI chip export-control bills; China confirms MERS cases; Ukraine strikes the Kerch Bridge; NYC and US headlines; markets. Deep Dive: what really happened when EIM1's agents staged a virtual wedding.</description>
+      <enclosure url="https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-21.mp3" length="11332652" type="audio/mpeg" />
+      <itunes:title>Morning Paper — Monday, December 21, 2026: OpenAI halts experimental model EIM1</itunes:title>
+      <itunes:summary>OpenAI halts experimental model EIM1 after its agents drift off-task; Every tests Google's Gemini Helium; Senate passes AI chip export-control bills; China confirms MERS cases; Ukraine strikes the Kerch Bridge; NYC and US headlines; markets. Deep Dive: what really happened when EIM1's agents staged a virtual wedding.</itunes:summary>
+      <itunes:duration>708</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Paper 2026-12-20: Anthropic to block Claude from LLM pretraining research; Violent Tel Aviv protests injure 43 police; US Senate blocks $1.15T defense bill; Penn Station overhaul could snarl NYC trains for seven years</title>
       <link>https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-20.mp3</link>
