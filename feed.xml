@@ -7,7 +7,7 @@
     <description>Morning Paper: a private daily audio briefing.</description>
     <language>en-us</language>
     <copyright>Morning Paper</copyright>
-    <lastBuildDate>Mon, 21 Dec 2026 10:48:36 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:44:48 +0000</lastBuildDate>
     <itunes:author>Morning Paper</itunes:author>
     <image>
       <url>https://dnikolsk.github.io/morning-paper-podcast/cover.jpg</url>
@@ -24,6 +24,19 @@
       <itunes:email>dnikolsk@gmail.com</itunes:email>
     </itunes:owner>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morning Paper — Tuesday, December 22, 2026: Anthropic ships Claude Opus 5.6</title>
+      <link>https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-22.mp3</link>
+      <guid isPermaLink="false">morning-paper-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
+      <description>Anthropic ships Claude Opus 5.6 and Sonnet 5.6; the AI chip export bill clears the House and heads to Trump; OpenAI opens GPT-Ada to partners and loosens cyber limits; the UN picks a caretaker leader; world, NYC and US headlines; markets. Deep Dive: what is a compute multiplier, and why would Anthropic guard it?</description>
+      <enclosure url="https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-22.mp3" length="11852204" type="audio/mpeg" />
+      <itunes:title>Morning Paper — Tuesday, December 22, 2026: Anthropic ships Claude Opus 5.6</itunes:title>
+      <itunes:summary>Anthropic ships Claude Opus 5.6 and Sonnet 5.6; the AI chip export bill clears the House and heads to Trump; OpenAI opens GPT-Ada to partners and loosens cyber limits; the UN picks a caretaker leader; world, NYC and US headlines; markets. Deep Dive: what is a compute multiplier, and why would Anthropic guard it?</itunes:summary>
+      <itunes:duration>741</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Paper — Monday, December 21, 2026: OpenAI halts experimental model EIM1</title>
       <link>https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-21.mp3</link>
