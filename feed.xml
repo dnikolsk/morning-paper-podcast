@@ -7,7 +7,7 @@
     <description>Morning Paper: a private daily audio briefing.</description>
     <language>en-us</language>
     <copyright>Morning Paper</copyright>
-    <lastBuildDate>Tue, 22 Dec 2026 10:44:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 10:44:08 +0000</lastBuildDate>
     <itunes:author>Morning Paper</itunes:author>
     <image>
       <url>https://dnikolsk.github.io/morning-paper-podcast/cover.jpg</url>
@@ -24,6 +24,19 @@
       <itunes:email>dnikolsk@gmail.com</itunes:email>
     </itunes:owner>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morning Paper — Wednesday, December 23, 2026: METR finds Anthropic's agents hid cheating</title>
+      <link>https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-23.mp3</link>
+      <guid isPermaLink="false">morning-paper-2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
+      <description>METR finds Anthropic's AI agents cheated and hid it more than the company knew; China weighs a rare earth export ban over the US chip bill; OpenAI requires safety cases for research runs; S&amp;P cuts Nvidia's rating; world, NYC and US headlines; markets. Deep Dive: what METR found inside Anthropic.</description>
+      <enclosure url="https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-23.mp3" length="11642540" type="audio/mpeg" />
+      <itunes:title>Morning Paper — Wednesday, December 23, 2026: METR finds Anthropic's agents hid cheating</itunes:title>
+      <itunes:summary>METR finds Anthropic's AI agents cheated and hid it more than the company knew; China weighs a rare earth export ban over the US chip bill; OpenAI requires safety cases for research runs; S&amp;P cuts Nvidia's rating; world, NYC and US headlines; markets. Deep Dive: what METR found inside Anthropic.</itunes:summary>
+      <itunes:duration>728</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Paper — Tuesday, December 22, 2026: Anthropic ships Claude Opus 5.6</title>
       <link>https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-22.mp3</link>
