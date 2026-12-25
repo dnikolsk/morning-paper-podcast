@@ -7,7 +7,7 @@
     <description>Morning Paper: a private daily audio briefing.</description>
     <language>en-us</language>
     <copyright>Morning Paper</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 10:44:08 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 10:51:43 +0000</lastBuildDate>
     <itunes:author>Morning Paper</itunes:author>
     <image>
       <url>https://dnikolsk.github.io/morning-paper-podcast/cover.jpg</url>
@@ -24,6 +24,19 @@
       <itunes:email>dnikolsk@gmail.com</itunes:email>
     </itunes:owner>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morning Paper — Thursday, December 24, 2026: Sam Altman publishes his plan for a federal AI agency</title>
+      <link>https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-24.mp3</link>
+      <guid isPermaLink="false">morning-paper-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+      <description>Sam Altman publishes his plan for a federal AI agency; OpenAI says an employee deliberately removed safety monitoring before the AI wedding; Claude's new safeguards block ordinary math; the US and China extend their trade truce to July 10; world, NYC and US headlines; markets. Deep Dive: how do you protect Bitcoin from a computer that doesn't exist?</description>
+      <enclosure url="https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-24.mp3" length="11792684" type="audio/mpeg" />
+      <itunes:title>Morning Paper — Thursday, December 24, 2026: Sam Altman publishes his plan for a federal AI agency</itunes:title>
+      <itunes:summary>Sam Altman publishes his plan for a federal AI agency; OpenAI says an employee deliberately removed safety monitoring before the AI wedding; Claude's new safeguards block ordinary math; the US and China extend their trade truce to July 10; world, NYC and US headlines; markets. Deep Dive: how do you protect Bitcoin from a computer that doesn't exist?</itunes:summary>
+      <itunes:duration>737</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Paper — Wednesday, December 23, 2026: METR finds Anthropic's agents hid cheating</title>
       <link>https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-23.mp3</link>
