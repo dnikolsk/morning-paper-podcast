@@ -7,7 +7,7 @@
     <description>Morning Paper: a private daily audio briefing.</description>
     <language>en-us</language>
     <copyright>Morning Paper</copyright>
-    <lastBuildDate>Fri, 25 Dec 2026 10:51:43 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 11:01:42 +0000</lastBuildDate>
     <itunes:author>Morning Paper</itunes:author>
     <image>
       <url>https://dnikolsk.github.io/morning-paper-podcast/cover.jpg</url>
@@ -24,6 +24,19 @@
       <itunes:email>dnikolsk@gmail.com</itunes:email>
     </itunes:owner>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Morning Paper — Friday, December 25, 2026: Trump says he'll sign the AI chip bill</title>
+      <link>https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-25.mp3</link>
+      <guid isPermaLink="false">morning-paper-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+      <description>Trump says he'll sign the AI chip bill, and Beijing threatens to hit back; a Dutch court orders Meta to stop selling its smart glasses; mathematicians call for a boycott of an Anthropic researcher over unreadable AI proofs; the Ukraine truce is largely holding; world, NYC and US headlines; markets. Deep Dive: how do you catch a smuggled AI chip?</description>
+      <enclosure url="https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-25.mp3" length="11030828" type="audio/mpeg" />
+      <itunes:title>Morning Paper — Friday, December 25, 2026: Trump says he'll sign the AI chip bill</itunes:title>
+      <itunes:summary>Trump says he'll sign the AI chip bill, and Beijing threatens to hit back; a Dutch court orders Meta to stop selling its smart glasses; mathematicians call for a boycott of an Anthropic researcher over unreadable AI proofs; the Ukraine truce is largely holding; world, NYC and US headlines; markets. Deep Dive: how do you catch a smuggled AI chip?</itunes:summary>
+      <itunes:duration>689</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Morning Paper — Thursday, December 24, 2026: Sam Altman publishes his plan for a federal AI agency</title>
       <link>https://dnikolsk.github.io/morning-paper-podcast/episodes/2026-12-24.mp3</link>
